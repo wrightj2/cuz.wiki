@@ -1,7 +1,9 @@
 Welcome to the cuz wiki!
 
+***
+
 **Test Data**
-Ecommerce Platforms to be tested
+<br>Ecommerce Platforms to be tested
 * Shopify
 * Magento
 * Woocommerce
