@@ -1,6 +1,14 @@
 Welcome to the cuz wiki!
 
 ***
+| Market Sectors                                                      | Global Instances |
+|---------------------------------------------------------------------|------------------|
+| Woo Commerce                                                        |                  |
+| Magento                                                             |                  |
+| Fashion                                                             |                  |
+| Food                                                                |                  |
+| Consumer Electronics                                                |                  |
+
 Fashion
 Food
 Consumer Electronics
@@ -18,7 +26,7 @@ Optical
 Pet Care
 Petrol
 Telecom
-**Test Data**
+<br>**Test Data**
 <br> *Ecommerce Platforms by Market Share*<br>
 
 | Platform                                                            | Global Instances | % of market |
