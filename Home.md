@@ -45,6 +45,7 @@ All of these sites sell generic prouducts available elsewhere (target market).<b
 * PrestaShop (does not appear to use microdata)
 <br>[https://www.bebesvictoria.es](https://www.bebesvictoria.es/minicunas-baratas/minicuna-disney-interbaby-mickey/#/color-azul)
 <br>[http://www.supershopcolombia.com](http://www.supershopcolombia.com/casio/8945-Reloj-Casio-G-shock-GA-100CF-1ADR-para-Hombre-pulso-Plastico-Negro.html#.WC7_JqKLS36)
+<br>[http://www.kiddies-kingdom.com](http://www.kiddies-kingdom.com/travel-systems/22861-cosatto-giggle-2-hold-3in1-travel-system-with-car-seat-go-lightly-2-new.html?gclid=CjwKEAiA6rrBBRDsrLGM4uTPkWASJADnWZQ4i41fZcuGw-vaY1unCOJji_ZgHvi2j5qVRBqVen0guxoCZrDw_wcB#fo_c=164&fo_k=001386eb832b83055ce45753e1c09b05&fo_s=gplauk)
 * Bigcommerce (not sure if uses microdata)
 <br>[http://www.sportbiketrackgear.com](http://www.sportbiketrackgear.com/alpinestars-a-1-roost-guard-2016-model/)
 <br>[https://www.discountelectronics.com](https://www.discountelectronics.com/dell-latitude-e6530-core-i7-laptop-windows-7/)
