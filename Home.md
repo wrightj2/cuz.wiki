@@ -30,7 +30,7 @@ Source: https://www.datanyze.com/market-share/e-commerce-platforms/
 <br>[https://thewebminer.com/filter?t=Magento&tld=.com](https://thewebminer.com/filter?t=Magento&tld=.com)
 
 **URLs for testing each platform**
-All of these sites sell generic prouducts available elsewhere (target market) and use Microdata.<br>
+All of these sites sell generic prouducts available elsewhere (target market).<br>
 * Woocommerce
 <br>[http://pedometers.co.uk](http://pedometers.co.uk/shop/step-counters/silva-ex-series-step-black-56052/)
 <br>[http://www.brandedbiker.co.uk](http://www.brandedbiker.co.uk/Givi-Luggage/Givi-Trekker-Outback-Monokey-Top-Case-58-Litre-Silver-9509)
@@ -42,7 +42,9 @@ All of these sites sell generic prouducts available elsewhere (target market) an
 <br>[http://www.mmawarehouse.ca](http://www.mmawarehouse.ca/collections/gloves/products/hypnotik-pro-hybrid-mma-glove-black)
 * Virtuemart
 * MonsterCommerce
-* PrestaShop
+* PrestaShop (does not appear to use microdata)
+<br>[https://www.bebesvictoria.es](https://www.bebesvictoria.es/minicunas-baratas/minicuna-disney-interbaby-mickey/#/color-azul)
+<br>[http://www.supershopcolombia.com](http://www.supershopcolombia.com/casio/8945-Reloj-Casio-G-shock-GA-100CF-1ADR-para-Hombre-pulso-Plastico-Negro.html#.WC7_JqKLS36)
 * Bigcommerce
 * Opencart
 * Hibu
