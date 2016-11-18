@@ -1,7 +1,23 @@
 Welcome to the cuz wiki!
 
 ***
-
+Fashion
+Food
+Consumer Electronics
+DIY&Gardening
+Furniture & Decoration
+Home Ware
+Footwear & Leather
+Personal Care
+Baby Ware
+Sport & Leisure
+Toy's & Games
+Books & Magazines
+Jewellery & Watches
+Optical
+Pet Care
+Petrol
+Telecom
 **Test Data**
 <br> *Ecommerce Platforms by Market Share*<br>
 
@@ -61,6 +77,8 @@ All of these sites sell generic prouducts available elsewhere (target market).<b
 * WP ecommerce
 * Wix
 * Weebly
+* ekmPowerShop
+<br>[http://www.mad4tools.com](http://www.mad4tools.com/hyundai-hy3400--hirepro-industrial-petrol-site-generator-27kw34kva-29786-p.asp)
 <br>**eCommerce systems used by bigger players**
 * Oracle/ATG
 <br>[http://www.johnlewis.com](http://www.johnlewis.com/lg-oled55b6v-oled-hdr-4k-ultra-hd-smart-tv-55-with-freeview-hd-freesat-hd-harman-kardon-sound-blade-slim-design-uhd-premium/p2761595)
