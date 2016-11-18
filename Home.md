@@ -3,14 +3,7 @@ Welcome to the cuz wiki!
 ***
 
 **Test Data**
-<br>Ecommerce Platforms to be tested
-* Shopify
-* Magento
-* Woocommerce
-* Bigcommerce
-* Wix
-* Weebly
-* PrestaShop
+<br> *Ecommerce Platforms by Market Share*<br>
 
 | Platform                                                            | Global Instances | % of market |
 |---------------------------------------------------------------------|------------------|-------------|
@@ -30,8 +23,7 @@ Welcome to the cuz wiki!
 | Zen Cart                                                            | 19,065           | 1%          |
 | Wp eCommerce                                                        | 17,130           | 1%          |
 |                                                                     |                  |             |
-| Source: https://www.datanyze.com/market-share/e-commerce-platforms/ |                  |             |
-	
+
 Source: https://www.datanyze.com/market-share/e-commerce-platforms/	
 
 **How to find sites using a specific ecommerce platform**
