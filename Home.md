@@ -16,8 +16,8 @@ Ecommerce Platforms to be tested
 **URLs for testing each platform**
 * Shopify
 * Magento
-http://www.cdkeys.com
-[http://thepowersite.co.uk](http://thepowersite.co.uk/hyundai-hyw2400p-2465psi-petrol-pressure-washer)
+<br>http://www.cdkeys.com
+<br>[http://thepowersite.co.uk](http://thepowersite.co.uk/hyundai-hyw2400p-2465psi-petrol-pressure-washer)
 * Woocommerce
 [https://www.headphone.com](https://www.headphone.com/collections/wireless/products/sennheiser-rs-175-wireless-headphone)
 [http://www.mmawarehouse.ca](http://www.mmawarehouse.ca/collections/gloves/products/hypnotik-pro-hybrid-mma-glove-black)
