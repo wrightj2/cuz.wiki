@@ -1,31 +1,26 @@
 Welcome to the cuz wiki!
 
 ***
-| Market Sectors                                                      | Global Instances |
-|---------------------------------------------------------------------|------------------|
-| Woo Commerce                                                        |                  |
-| Magento                                                             |                  |
-| Fashion                                                             |                  |
-| Food                                                                |                  |
-| Consumer Electronics                                                |                  |
+| Market Sectors         |
+|------------------------|
+| Fashion                |
+| Food                   |
+| Consumer Electronics   |
+| DIY&Gardening          |
+| Furniture & Decoration |
+| Home Ware              |
+| Footwear & Leather     |
+| Personal Care          |
+| Baby Ware              |
+| Sport & Leisure        |
+| Toy's & Games          |
+| Books & Magazines      |
+| Jewellery & Watches    |
+| Optical                |
+| Pet Care               |
+| Petrol                 |
+| Telecom                |
 
-Fashion
-Food
-Consumer Electronics
-DIY&Gardening
-Furniture & Decoration
-Home Ware
-Footwear & Leather
-Personal Care
-Baby Ware
-Sport & Leisure
-Toy's & Games
-Books & Magazines
-Jewellery & Watches
-Optical
-Pet Care
-Petrol
-Telecom
 <br>**Test Data**
 <br> *Ecommerce Platforms by Market Share*<br>
 
