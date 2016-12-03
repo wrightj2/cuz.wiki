@@ -27,10 +27,12 @@ All of these sites sell generic prouducts available elsewhere (target market).<b
 <br>https://www.cleverboxes.com
 <br>https://www.mcaleicester.co.uk
 <br>https://www.dalescycles.com
+<br>http://www.sgs-engineering.com
 * Shopify
 <br>[https://www.headphone.com](https://www.headphone.com/collections/wireless/products/sennheiser-rs-175-wireless-headphone)
 <br>[http://www.mmawarehouse.ca](http://www.mmawarehouse.ca/collections/gloves/products/hypnotik-pro-hybrid-mma-glove-black)
 <br>https://www.justgolfonline.co.uk
+<br>https://www.maxpressurewashers.co.uk
 * Virtuemart
 * MonsterCommerce
 * PrestaShop (does not appear to use microdata)
@@ -64,6 +66,7 @@ All of these sites sell generic prouducts available elsewhere (target market).<b
 <br>http://www.homewoodltd.co.uk
 * WP ecommerce
 * Wix
+<br>http://www.mechgroup.co.uk
 * Weebly
 * Actinic
 <br>http://www.pedalon.co.uk/
