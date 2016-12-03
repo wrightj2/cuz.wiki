@@ -4,6 +4,7 @@ Welcome to the cuz wiki!
 
 **How to find sites using a specific ecommerce platform**
 <br>[https://thewebminer.com/filter?t=Magento&tld=.com](https://thewebminer.com/filter?t=Magento&tld=.com)
+<br>https://wappalyzer.com
 
 **URLs for testing each platform**
 All of these sites sell generic prouducts available elsewhere (target market).<br>
