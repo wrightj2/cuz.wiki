@@ -63,6 +63,7 @@ All of these sites sell generic prouducts available elsewhere (target market).<b
 <br>http://www.omgjeans.com
 <br>https://www.buywiseappliances.co.uk
 <br>https://www.powerdirect.co.uk
+<br>https://www.thegassuperstore.co.uk
 * Shopify
 <br>[https://www.headphone.com](https://www.headphone.com/collections/wireless/products/sennheiser-rs-175-wireless-headphone)
 <br>[http://www.mmawarehouse.ca](http://www.mmawarehouse.ca/collections/gloves/products/hypnotik-pro-hybrid-mma-glove-black)
