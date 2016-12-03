@@ -50,6 +50,10 @@ All of these sites sell generic prouducts available elsewhere (target market).<b
 * Volusion
 * Ecwid
 * Zen Cart
+<br>http://www.crazystereo.com
+<br>http://www.birdstackle.com
+<br>http://telescopeshop.co.za
+<br>http://www.homewoodltd.co.uk
 * WP ecommerce
 * Wix
 * Weebly
