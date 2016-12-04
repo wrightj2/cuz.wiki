@@ -11,6 +11,7 @@ All of these sites sell generic prouducts available elsewhere (target market).<b
 * Woocommerce
 <br>[http://pedometers.co.uk](http://pedometers.co.uk/shop/step-counters/silva-ex-series-step-black-56052/)
 <br>[http://www.brandedbiker.co.uk](http://www.brandedbiker.co.uk/Givi-Luggage/Givi-Trekker-Outback-Monokey-Top-Case-58-Litre-Silver-9509)
+<br>https://www.luxusschall.de
 * Magento
 <br>http://www.cdkeys.com
 <br>[http://thepowersite.co.uk](http://thepowersite.co.uk/hyundai-hyw2400p-2465psi-petrol-pressure-washer)
