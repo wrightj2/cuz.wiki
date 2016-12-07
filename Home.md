@@ -58,6 +58,7 @@ All of these sites sell generic prouducts available elsewhere (target market).<b
 * osCommerce
 <br>http://guitarcenter.pl
 <br>https://www.bananafingers.co.uk
+<br>http://www.yoytec.com/product_info.php/products_id/14322
 * Adobe Bus Catalyst
 * Volusion
 * Ecwid
